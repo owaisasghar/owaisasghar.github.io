@@ -184,14 +184,12 @@ const projects: Record<Category, Project[]> = {
       description: "Retrieval-augmented document assistant built with multiple vector stores and LLM providers for grounded question answering.",
       tags: ["LangChain", "Pinecone", "ChromaDB"],
       icon: <Brain className="h-10 w-10 text-primary" />,
-      repoUrl: "https://github.com/owaisasghar/smart-llm-agents",
     },
     {
       title: "Multi-Agent AI System",
       description: "LangGraph workflow that coordinates specialized, tool-using LLM agents for multi-step reasoning, routing, retrieval, and task execution.",
       tags: ["LangGraph", "Tool Calling", "Multi-Agent"],
       icon: <Bot className="h-10 w-10 text-primary" />,
-      repoUrl: "https://github.com/owaisasghar/smart-llm-agents",
     },
     {
       title: "OCR Invoice Extraction",
