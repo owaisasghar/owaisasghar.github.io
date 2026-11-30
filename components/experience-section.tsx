@@ -43,7 +43,7 @@ export function ExperienceSection() {
               <div className="space-y-3">
                 <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center">
                   <h3 className="text-xl font-bold">AI Engineer</h3>
-                  <span className="text-sm text-muted-foreground">June 2023 - October 2026</span>
+                  <span className="text-sm text-muted-foreground">June 2023 - August 2026</span>
                 </div>
                 <p className="text-primary font-medium">
                   <Link

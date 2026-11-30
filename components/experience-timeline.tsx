@@ -17,7 +17,7 @@ export function ExperienceTimeline() {
             <CardContent className="p-6">
               <div className="flex items-center justify-between space-x-2 mb-1">
                 <h3 className="font-bold text-lg">AI Engineer</h3>
-                <time className="font-medium text-muted-foreground">June 2023 - October 2026</time>
+                <time className="font-medium text-muted-foreground">June 2023 - August 2026</time>
               </div>
               <div className="text-muted-foreground mb-2">Blitzkrieg Defense Solutions, Cavalier Group</div>
               <ul className="list-disc pl-5 space-y-2 text-sm">
