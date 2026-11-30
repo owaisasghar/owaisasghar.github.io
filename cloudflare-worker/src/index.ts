@@ -8,7 +8,7 @@ type ChatMessage = { role: "user" | "assistant"; content: string }
 type KnowledgeChunk = { title: string; keywords: string[]; content: string }
 
 const DAILY_LIMIT = 10
-const MODEL = "@cf/meta/llama-3.2-1b-instruct"
+const MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
 
 const knowledge: KnowledgeChunk[] = [
   {
@@ -149,7 +149,8 @@ export default {
       }) as { response?: string }
 
       return json({ answer: result.response || "I couldn’t find that information in the portfolio.", remaining: limit.remaining }, 200, headers)
-    } catch {
+    } catch (error) {
+      console.error("Workers AI call failed", MODEL, error instanceof Error ? error.message : error)
       return json({ error: "The AI service is temporarily unavailable. Please try again shortly.", remaining: limit.remaining }, 503, headers)
     }
   },
